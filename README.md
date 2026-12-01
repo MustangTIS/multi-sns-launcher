@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Assets/icon300_2.png" alt="Multi-SNS Share Launcher Icon" width="128" height="128">
+  <img src="Assets/icon300.png" alt="Multi-SNS Share Launcher Icon" width="128" height="128">
   <h1>Multi-SNS Share Launcher</h1>
   <p>
     <strong>Browser extension (Manifest V3) to share the current page title and URL to multiple SNS platforms at once.</strong><br>
