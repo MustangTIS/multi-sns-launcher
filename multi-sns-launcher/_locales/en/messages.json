@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Multi-SNS Share Launcher"
+  },
+  "extDescription": {
+    "message": "Open share pages for multiple SNS platforms with current page info"
+  },
+  "actionTitle": {
+    "message": "Share to SNS"
+  }
+}

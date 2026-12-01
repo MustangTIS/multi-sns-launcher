@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Multi-SNS Share Launcher"
+  },
+  "extDescription": {
+    "message": "現在のページ情報をまとめて複数SNSの共有画面へ渡す拡張機能"
+  },
+  "actionTitle": {
+    "message": "SNSへ共有"
+  }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title id="pageTitle">SNS共有 送信先設定</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 24px auto;
+      padding: 0 16px;
+      background: #121417;
+      color: #f0f2f5;
+      font-family: sans-serif;
+      font-size: 13px;
+    }
+    .preset-box {
+      background: #181b20;
+      border: 1px solid #2c333d;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 14px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .preset-box select {
+      width: auto;
+      min-width: 260px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      background: #181b20;
+    }
+    th, td {
+      border: 1px solid #2c333d;
+      padding: 8px;
+      text-align: left;
+      font-size: 13px;
+    }
+    input, select {
+      width: 100%;
+      box-sizing: border-box;
+      background: #222730;
+      color: #fff;
+      border: 1px solid #3a424e;
+      border-radius: 4px;
+      padding: 6px;
+    }
+    input[disabled], select[disabled] {
+      opacity: 0.6;
+    }
+    .row-actions {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .primary { background: #2b7de9; color: #fff; font-weight: bold; }
+    .secondary { background: #2c333d; color: #eee; }
+    .danger { background: #8b2635; color: #fff; padding: 5px 9px; }
+    #msg { color: #8ce99a; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h2 id="headingTitle">送信先・文字数リミット設定</h2>
+  <p id="headingDesc">標準SNSのほか、Mastodon / Fediverse の主要サーバーや任意のインスタンスを追加できます。</p>
+
+  <div class="preset-box">
+    <span id="presetLabel">サーバー追加：</span>
+    <select id="presetSelect"></select>
+    <button id="addBtn" class="secondary">＋ リストに追加</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th id="thName" style="width: 24%;">表示名</th>
+        <th id="thType" style="width: 24%;">種別</th>
+        <th id="thUrl" style="width: 28%;">ベースURL</th>
+        <th id="thLimit" style="width: 14%;">文字数上限</th>
+        <th id="thAction" style="width: 10%;">操作</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+
+  <div class="row-actions">
+    <button id="saveBtn" class="primary">設定を保存</button>
+    <button id="resetBtn" class="secondary">初期状態に戻す</button>
+    <span id="msg"></span>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
