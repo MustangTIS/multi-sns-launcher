@@ -5,6 +5,9 @@
     <strong>Browser extension (Manifest V3) to share the current page title and URL to multiple SNS platforms at once.</strong><br>
     現在のページタイトルとURLを複数SNSの共有画面へまとめて渡せるブラウザ拡張機能
   </p>
+  <p>
+    📖 <a href="https://mustangtis.wjg.jp/apps-manual/Multi-SNS-Share-Launcher/"><strong>公式オンラインマニュアル / Official Manual</strong></a>
+  </p>
 </div>
 
 ---
@@ -30,21 +33,21 @@ APIキーの取得やOAuth認証を一切使わず、各SNS公式のWeb共有画
 
 ## ✨ 主な機能 / Key Features
 
-* **複数SNSへの一括共有 / Multi-SNS Batch Share**
-  * **X (Twitter)**・**Bluesky**・**Facebook（URL共有）** の共有ページをワンクリックで同時に開きます。
-  * Opens web share dialogs for **X (Twitter)**, **Bluesky**, and **Facebook (URL share)** simultaneously with one click.
-* **Mastodon / Fediverse サーバー追加対応 / Mastodon & Fediverse Support**
-  * 設定画面のプリセットから主要インスタンス（`mastodon.social`、`mstdn.jp`、`Fedibird`、`Pawoo`、`Vivaldi Social`、`Misskey.io`）を簡単に追加できるほか、任意のURLと文字数上限を指定したカスタム登録にも対応しています。
-  * Easily add major Fediverse instances from built-in presets or register custom servers with custom character limits on the options page.
-* **リアルタイム文字数カウンター＆リミットゲージ / Real-time Character Counter & Limit Gauges**
-  * 送信先ごとの文字数上限に対する割合をゲージ表示し、残り1割以内で黄色警告、超過で赤色警告を表示します。
-  * Displays per-target progress bars with yellow warnings (≥90%) and red alerts when the character limit is exceeded.
-* **自動クリップボードコピー＆長文502エラー対策 / Auto-Clipboard Copy & Long-URL Fallback**
-  * 送信ボタンを押すと本文が自動的にクリップボードへコピーされるため、Discordやメモ帳への貼り付けにもそのまま使えます。共有URLが長すぎる場合は、サーバー側の502エラーを防ぐためベースURLのみを開くフォールバック動作を備えています。
-  * Automatically copies the formatted post text to the clipboard on sending (handy for pasting into Discord or editors). If the generated share URL exceeds safe length limits, it automatically falls back to opening the base URL to prevent 502 Bad Gateway errors.
-* **日英自動切り替え / Bilingual UI (Japanese & English)**
-  * ブラウザの表示言語が日本語の場合は日本語UI、それ以外の環境では英語UIに自動で切り替わります。
-  * Automatically switches between Japanese (for Japanese locales) and English (for all other locales).
+- **複数SNSへの一括共有 / Multi-SNS Batch Share**
+  - **X (Twitter)**・**Bluesky**・**Facebook（URL共有）** の共有ページをワンクリックで同時に開きます。
+  - Opens web share dialogs for **X (Twitter)**, **Bluesky**, and **Facebook (URL share)** simultaneously with one click.
+- **Mastodon / Fediverse サーバー追加対応 / Mastodon & Fediverse Support**
+  - 設定画面のプリセットから主要インスタンス（`mastodon.social`、`mstdn.jp`、`Fedibird`、`Pawoo`、`Vivaldi Social`、`Misskey.io`）を簡単に追加できるほか、任意のURLと文字数上限を指定したカスタム登録にも対応しています。
+  - Easily add major Fediverse instances from built-in presets or register custom servers with custom character limits on the options page.
+- **リアルタイム文字数カウンター＆リミットゲージ / Real-time Character Counter & Limit Gauges**
+  - 送信先ごとの文字数上限に対する割合をゲージ表示し、残り1割以内で黄色警告、超過で赤色警告を表示します。
+  - Displays per-target progress bars with yellow warnings (≥90%) and red alerts when the character limit is exceeded.
+- **自動クリップボードコピー＆長文502エラー対策 / Auto-Clipboard Copy & Long-URL Fallback**
+  - 送信ボタンを押すと本文が自動的にクリップボードへコピーされるため、Discordやメモ帳への貼り付けにもそのまま使えます。共有URLが長すぎる場合は、サーバー側の502エラーを防ぐためベースURLのみを開くフォールバック動作を備えています。
+  - Automatically copies the formatted post text to the clipboard on sending (handy for pasting into Discord or editors). If the generated share URL exceeds safe length limits, it automatically falls back to opening the base URL to prevent 502 Bad Gateway errors.
+- **日英自動切り替え / Bilingual UI (Japanese & English)**
+  - ブラウザの表示言語が日本語の場合は日本語UI、それ以外の環境では英語UIに自動で切り替わります。
+  - Automatically switches between Japanese (for Japanese locales) and English (for all other locales).
 
 ---
 
@@ -53,12 +56,12 @@ APIキーの取得やOAuth認証を一切使わず、各SNS公式のWeb共有画
 ### 1. リリース版のダウンロード / Download Release
 1. **[Latest Release（最新リリースページ）](https://github.com/MustangTIS/multi-sns-launcher/releases/latest)** を開きます。
 2. ページ下部の **「Assets」** 欄にある **`multi-sns-launcher.zip`** をクリックしてダウンロードします。
-   * ※ `Source code (zip)` ではなく、配布用パッケージの `multi-sns-launcher.zip` を選択してください。
+   - ※ `Source code (zip)` ではなく、配布用パッケージの `multi-sns-launcher.zip` を選択してください。
 3. ダウンロードした `multi-sns-launcher.zip` を右クリックし、「すべて展開」などで任意のフォルダに解凍します（`manifest.json` が入っているフォルダをそのまま残しておきます）。
 
 1. Open the **[Latest Release page](https://github.com/MustangTIS/multi-sns-launcher/releases/latest)**.
 2. Under the **Assets** section at the bottom of the release notes, click **`multi-sns-launcher.zip`** to download it.
-   * *Note: Please download `multi-sns-launcher.zip` rather than `Source code (zip)`.*
+   - *Note: Please download `multi-sns-launcher.zip` rather than `Source code (zip)`.*
 3. Extract `multi-sns-launcher.zip` to a permanent local folder (keep the extracted folder containing `manifest.json`, as the browser loads the extension from there).
 
 ### 2. ブラウザへの読み込み / Load into Browser
@@ -76,6 +79,9 @@ APIキーの取得やOAuth認証を一切使わず、各SNS公式のWeb共有画
 
 ## 🛠️ 使い方 / Usage
 
+> 📖 **画像付きの詳しい操作手順や設定方法は、[公式オンラインマニュアル](https://mustangtis.wjg.jp/apps-manual/Multi-SNS-Share-Launcher/) をご覧ください。**  
+> For detailed visual guides and configuration instructions, please visit the **[Official Online Manual](https://mustangtis.wjg.jp/apps-manual/Multi-SNS-Share-Launcher/)** (Japanese).
+
 1. 共有したいWebページや検索結果を開いた状態で、ツールバーの拡張機能アイコンをクリックします。
 2. 自動的に入力された「ページタイトル＋URL」を必要に応じて編集し、文字数ゲージを確認します。
 3. 送信したいSNSにチェックを入れ、**「コピーしてSNSを開く（Copy & Open SNS）」** をクリックします。
@@ -90,8 +96,8 @@ APIキーの取得やOAuth認証を一切使わず、各SNS公式のWeb共有画
 
 ## 🔒 プライバシーと権限 / Privacy & Permissions
 
-* **`activeTab`**：拡張機能アイコンをクリックした瞬間のタブのタイトルとURLを取得するためだけに使用します。バックグラウンドでの閲覧履歴収集や外部サーバーへのデータ送信は一切行いません。
-* **`storage`**：選択した送信先やカスタム追加したサーバー設定をブラウザのローカルストレージに保存するために使用します。
+- **`activeTab`**：拡張機能アイコンをクリックした瞬間のタブのタイトルとURLを取得するためだけに使用します。バックグラウンドでの閲覧履歴収集や外部サーバーへのデータ送信は一切行いません。
+- **`storage`**：選択した送信先やカスタム追加したサーバー設定をブラウザのローカルストレージに保存するために使用します。
 
-* **`activeTab`**: Used solely to read the title and URL of the active tab when you click the extension icon. No browsing history is tracked, and no data is sent to external servers.
-* **`storage`**: Used to save your target checkboxes and custom server configurations locally in your browser.
+- **`activeTab`**: Used solely to read the title and URL of the active tab when you click the extension icon. No browsing history is tracked, and no data is sent to external servers.
+- **`storage`**: Used to save your target checkboxes and custom server configurations locally in your browser.
